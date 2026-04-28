@@ -21,6 +21,10 @@ This project presents a Sales Overview Dashboard for 2023 using Power BI.
 
 * SalesDashboard.pbix
 
+## Dashboard Preview
+ *<img width="1338" height="756" alt="powerbiss" src="https://github.com/user-attachments/assets/9dfc5ca6-8b5e-4e90-9c0f-98697446904c" />
+
+
 ##  Insights
 
 * Mountain Bikes are the top-performing category
